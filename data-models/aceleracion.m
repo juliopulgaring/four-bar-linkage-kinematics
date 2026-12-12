@@ -1,0 +1,16 @@
+a=50;
+b=74;
+c=78;
+d=66;
+teta2=33;
+teta3=33;
+teta4=61;
+w2=53;
+w3=36;
+w4=0;
+a2=26.5;
+a3=((a*a2*sin(teta4-teta2))+(a*(w2^2)*cos(teta2-teta4))+(b*(w3^2)*cos(teta3-teta4))-(c*(w4^2)))/(b*sin(teta3-teta4));
+a4=((a*a2*sin(teta3-teta4))+(a*(w2^2)*cos(teta2-teta3))+(b*(w3^2))-(c*(w4^2)*cos(teta4-teta3)))/(c*sin(teta3-teta4));
+AA=sqrt(((-a*a2*sin(teta2)-a*(w2^2)*cos(teta2))^2)+((a*a2*cos(teta2)-a*(w2^2)*sin(teta2))^2));
+ABA=sqrt(((-b*a3*sin(teta3)-b*(w3^2)*cos(teta3))^2)+((b*a3*cos(teta3)-b*(w3^2)*sin(teta3))^2));
+AB=sqrt(((-c*a4*sin(teta4)-c*(w4^2)*cos(teta4))^2)+((c*a4*cos(teta4)-c*(w4^2)*sin(teta4))^2));
